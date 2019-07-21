@@ -14,16 +14,6 @@ Some proj info:
 
 ---
 
-#### table poll
-
-|COL    |type|key
-|-------|----|--
-|id     |int |//setup by db
-|user_id|int |
-|state  |int |
-
----
-
 #### table answers
 
 |COL    |type|key
@@ -34,17 +24,8 @@ Some proj info:
 |date   |text|
 ---
 
-#### table season
 
-|COL        |type|key
-|-------    |----|--
-|id         |int |//setup by db
-|start_point|text|
-|end_point  |text|
-|chat       |text|
----
-
-#### table quest
+#### table question
 
 |COL  |type|key
 |-----|----|--
@@ -52,11 +33,32 @@ Some proj info:
 |quest|text|
 ---
 
-#### table quest
+#### table user_answer
 
 |COL     |type|key
 |--------|----|--
 |id      |int |//setup by db
-|quest_id|id  |
-|ans     |text|
+|quest_id|id  |foreign key
+|ans_id  |id  |foreign key
+|time    |text|
+---
+
+#### table user_answer
+
+|COL        |type|key
+|-------    |----|--
+|id         |int |//setup by db
+|start_point|timestamp|
+|end_point  |timestamp|
+|chat       |text|
+---
+
+#### table season
+
+|COL        |type|key
+|-------    |----|--
+|id         |int |//setup by db
+|start_point|timestamp|
+|end_point  |timestamp|
+|chat       |text|
 ---
