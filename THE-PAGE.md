@@ -43,3 +43,20 @@ Some proj info:
 |end_point  |text|
 |chat       |text|
 ---
+
+#### table quest
+
+|COL  |type|key
+|-----|----|--
+|id   |int |//setup by db
+|quest|text|
+---
+
+#### table quest
+
+|COL     |type|key
+|--------|----|--
+|id      |int |//setup by db
+|quest_id|id  |
+|ans     |text|
+---
